@@ -1,2 +1,2 @@
 # ZarifGamesOfficalWebsite
-The Main website
+This website is made to make an offical webpage for ZarifGames
